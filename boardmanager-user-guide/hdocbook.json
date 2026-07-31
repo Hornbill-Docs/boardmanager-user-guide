@@ -4,7 +4,7 @@
   "description": "How to use the Board Manager application",
   "publicSource": "https://github.com/Hornbill-Docs/boardmanager-user-guide",
   "productFamily": "hdocs",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "audience": [
     "public"
   ],
@@ -19,17 +19,17 @@
       },
       {
         "text": "Boards",
-        "expand": "true",
+        "expand": true,
         "items": [
-            {
-              "text": "Toolbar",
-              "link": "boardmanager-user-guide/toolbar"
-            },
-            {
-              "text": "Board Administration",
-              "link": "boardmanager-user-guide/board-administration"
-            }
-          ]  
+          {
+            "text": "Toolbar",
+            "link": "boardmanager-user-guide/toolbar"
+          },
+          {
+            "text": "Board Administration",
+            "link": "boardmanager-user-guide/board-administration"
+          }
+        ]
       }
     ]
   },
