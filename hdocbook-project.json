@@ -1,7 +1,7 @@
 {
   "docId": "boardmanager-user-guide",
   "redirects": [
-    { "url": "/boardmanager-user-guide/index", "location": "/boardmanager-user-guide/overview", "code": 308 }
+    { "url": "/boardmanager-user-guide/index", "location": "/boardmanager-user-guide/overview", "code": 301 }
   ],
   "pdfGeneration": {
     "enable": true,
