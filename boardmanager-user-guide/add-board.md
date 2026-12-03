@@ -1,5 +1,5 @@
 ---
-url: https://wiki.hornbill.com/index.php?title=Add_Board
+draft: true
 ---
 
 # Add Board
