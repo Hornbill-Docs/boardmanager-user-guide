@@ -1,3 +1,7 @@
+---
+draft: true
+---
+
 # Board administration
 
 * Design Board

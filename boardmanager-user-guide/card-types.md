@@ -1,3 +1,7 @@
+---
+draft: true
+---
+
 # Card Types
 
 When creating or managing a board, choose which type of cards you will allow to be added to the board
